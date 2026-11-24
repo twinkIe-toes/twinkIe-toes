@@ -26,17 +26,9 @@ i listen to Mitski, Tyler the Creator, and Malcolm Todd!
 i fictionkin
 Megatron,(Transformers)
 Sideswipe (Transformers)
-shrimpo, (Dandys world)
-C00lkidd (not forsaken),
-doey, (poppy playtime)
 Matt, (the last guest)
 Wallter(Regretevator)
-Mark(Regretevator)
-Jard(Evade)
-Hotdog(Die of Death)
 Spinel (Steven Universe)
-Broken Spawn (Let him go)
-Boombox (Phighting)
 Clancy (Midnight Gospel)
 Noobador (Block Tales)
 Ron (Dive)
@@ -50,4 +42,3 @@ bru idk what i'm doing
 
 # RECROOM IS FUCKING GONE
 
-uhhh lmk if my strawpage isn't working, i've been trying to figure out why.
