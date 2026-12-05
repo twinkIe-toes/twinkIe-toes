@@ -11,7 +11,6 @@ I do make art! especially trying to learn better poses, i just do the same ones 
 ---
 i'm sorry TADC fans but Jax is so overrated bro, can we get some hate on this guy
 
-go to my strawpage and draw me smth pretty
 
 ![tumblr_107e184a351788a5c356dc77f2766333_020c649e_640](https://github.com/user-attachments/assets/67f31c5d-4377-4832-b2c8-870781c7b0cf)
 
